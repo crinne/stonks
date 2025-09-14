@@ -1,0 +1,40 @@
+{
+  "name": "scraper",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev:api": "bun --hot src/server.ts",
+    "dev:scheduler": "bun --hot src/scheduler.ts",
+    "dev": "concurrently \"bun run dev:api\" \"bun run dev:scheduler\"",
+    "start:api": "bun src/server.ts",
+    "start:scheduler": "bun src/scheduler.ts",
+    "start": "concurrently \"bun run start:api\" \"bun run start:scheduler\"",
+    "test": "bun test",
+    "db:migrate:make": "bun ./node_modules/.bin/knex --knexfile ./knexfile.ts migrate:make",
+    "db:migrate:latest": "bun ./node_modules/.bin/knex --knexfile ./knexfile.ts migrate:latest",
+    "db:migrate:rollback": "bun ./node_modules/.bin/knex --knexfile ./knexfile.ts migrate:rollback",
+    "db:seed": "bun ./node_modules/.bin/knex --knexfile ./knexfile.ts seed:run"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/pg": "^8.15.5"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@hono/zod-validator": "^0.7.2",
+    "@socket.io/bun-engine": "^0.0.2",
+    "hono": "^4.9.6",
+    "i": "^0.3.7",
+    "ioredis": "^5.7.0",
+    "knex": "^3.1.0",
+    "npm": "^11.6.0",
+    "pg": "^8.16.3",
+    "redis": "^5.8.2",
+    "socket.io": "^4.8.1",
+    "winston": "^3.17.0",
+    "zod": "^4.1.7"
+  }
+}

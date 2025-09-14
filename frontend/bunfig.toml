@@ -1,0 +1,7 @@
+[test]
+# This ensures your setup file (for jest-dom) runs before every test.
+preload = ["./tests/setup.ts"]
+
+# This tells Bun to use JSDOM as the default environment for all tests.
+# This is the key change that makes the 'document' object available.
+environment = "jsdom"
