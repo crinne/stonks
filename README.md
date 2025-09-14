@@ -14,6 +14,7 @@ A small project to show you how you can create your own crypto watcher. Most eff
 ```shell
     docker compose up
 ```
+and open browser at: http://localhost:8080
 
 ## How to Run in Development Mode
 
