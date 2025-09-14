@@ -216,7 +216,7 @@ export default function CryptoPriceViewer() {
     if (!socket) return;
 
     function onConnect() {
-      if (tokens.lxength > 0) {
+      if (tokens.length > 0) {
         const symbols = tokens.map((t) => t.symbol);
         socket.emit("join-rooms", symbols);
       }

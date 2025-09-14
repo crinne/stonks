@@ -28,7 +28,7 @@
     "@types/react": "^19.1.10",
     "@types/react-dom": "^19.1.7",
     "@types/testing-library__jest-dom": "^6.0.0",
-    "@vitejs/plugin-react": "^5.0.0",
+    "@vitejs/plugin-react": "^5.0.2",
     "bun-types": "^1.2.22",
     "eslint": "^9.33.0",
     "eslint-plugin-react-hooks": "^5.2.0",
